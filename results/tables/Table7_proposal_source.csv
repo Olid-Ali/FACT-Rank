@@ -1,0 +1,6 @@
+,mean,mean,mean,mean,mean,mean,sd,sd,sd,sd,sd,sd
+,IoUmean,IoU50,IoU75,photo_AUC,photo_ACC,face_accuracy,IoUmean,IoU50,IoU75,photo_AUC,photo_ACC,face_accuracy
+proposals,,,,,,,,,,,,
+detected faces,87.14,91.66,91.17,97.97,92.23,97.89,0.05,0.06,0.05,0.02,0.09,0.01
+"detected faces, no refinement",85.82,91.65,89.64,97.97,92.23,97.89,0.04,0.05,0.03,0.02,0.1,0.01
+boxes provided with the dataset,91.77,91.76,91.76,98.04,92.32,97.31,0.08,0.08,0.08,0.01,0.11,0.03

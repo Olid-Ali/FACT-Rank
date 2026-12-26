@@ -1,0 +1,13 @@
+run,seed,training_pairs,best_epoch,restarted,IoU50,word_F1,AUC,criterion
+"development: base encoder, synthetic swaps",42,39363,4,False,,63.22,91.0,77.11
+"development: base encoder, synthetic swaps",43,39363,4,False,,65.0,91.89,78.44
+"development: base encoder, no synthetic swaps",42,39363,4,False,,56.3,90.49,73.39
+"development: base encoder, no synthetic swaps",43,39363,3,False,,56.41,88.26,72.34
+"development: large encoder, synthetic swaps",42,39363,4,False,,54.03,80.22,67.12
+"development: large encoder, synthetic swaps",43,39363,4,False,,54.07,80.22,67.14
+final caption expert,42,157169,5,False,,74.71,95.71,85.21
+final caption expert,43,157169,5,False,,75.36,95.73,85.54
+final caption expert,44,157169,5,False,,74.5,95.59,85.04
+final face expert,42,157169,5,False,91.8,,97.96,94.88
+final face expert,43,157169,5,False,91.72,,97.86,94.79
+final face expert,44,157169,5,False,91.8,,97.85,94.82

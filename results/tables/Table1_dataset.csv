@@ -1,0 +1,4 @@
+split,released,used,exact_duplicates_removed,manipulated_face,manipulated_caption,authentic_pairs,photographs,news_items
+train,208184,157169,51015,84295,41875,53077,141189,56894
+val,22126,22126,0,11934,5866,7473,19909,7975
+test,50705,50705,0,26904,14393,16876,45264,18360

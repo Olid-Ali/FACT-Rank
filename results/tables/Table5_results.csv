@@ -1,0 +1,13 @@
+,task,single_mean,single_sd,single_ci_low,single_ci_high,ensemble,ensemble_ci_low,ensemble_ci_high
+AUC,pair detection,96.77,0.01,96.64,96.89,97.07,96.95,97.2
+EER,pair detection,9.35,0.06,9.11,9.58,8.92,8.66,9.18
+ACC,pair detection,90.8,0.02,90.58,91.04,91.22,90.98,91.47
+mAP,manipulation type,93.68,0.16,93.44,93.92,94.41,94.19,94.64
+CF1,manipulation type,86.65,0.13,86.37,86.93,87.42,87.12,87.72
+OF1,manipulation type,87.43,0.13,87.2,87.67,88.13,87.89,88.39
+IoUmean,face grounding,87.14,0.05,86.94,87.37,87.52,87.31,87.76
+IoU50,face grounding,91.66,0.06,91.45,91.89,91.91,91.68,92.15
+IoU75,face grounding,91.17,0.05,90.95,91.41,91.43,91.21,91.68
+Precision,word grounding,73.19,0.66,72.7,73.68,73.79,73.29,74.32
+Recall,word grounding,78.64,1.13,77.93,79.34,79.89,79.15,80.62
+F1,word grounding,75.81,0.17,75.35,76.27,76.72,76.25,77.2

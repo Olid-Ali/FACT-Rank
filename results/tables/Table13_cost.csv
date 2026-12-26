@@ -1,0 +1,16 @@
+,value
+"CLIP ViT-B/16 image encoder, frozen parameters (M)",85.8
+"Face expert, latency, batch size 1 (ms)",31.27
+"Face expert, latency, batched (ms)",14.43
+"Face expert, trainable parameters (M)",14.83
+"Face expert, training time (min)",36.9
+"Face expert, throughput (pairs/s)",380.75
+"Face expert, waiting for data (%)",0.27
+"Face expert, peak memory per GPU (GB)",6.09
+"Caption expert, trainable parameters (M)",113.05
+"Caption expert, training time (min)",33.64
+"Caption expert, throughput (pairs/s)",484.91
+"Caption expert, waiting for data (%)",0.12
+"Caption expert, peak memory per GPU (GB)",4.35
+"GPU 0, mean utilisation (%)",88.0
+"GPU 1, mean utilisation (%)",88.62

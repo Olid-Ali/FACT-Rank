@@ -1,0 +1,6 @@
+,single model,single model,single model,single model,single model,ensemble,ensemble,ensemble,ensemble
+,n,AP,AUC,F1,word_F1,AP,AUC,F1,word_F1
+face swap,14568.0,96.0,97.94,88.83,,96.44,98.18,89.43,
+face attribute,12336.0,96.47,98.47,89.89,,96.98,98.68,90.54,
+caption swap,10416.0,91.72,96.5,83.92,79.77,92.33,96.75,84.7,80.37
+caption attribute,3977.0,90.52,98.28,83.84,74.07,91.89,98.57,84.97,74.04

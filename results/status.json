@@ -1,0 +1,43 @@
+{
+  "design": {
+    "swaps": true,
+    "large": false,
+    "reference": 77.10594853986677
+  },
+  "runs": {
+    "ctrl_text_full_s42": "done",
+    "ctrl_text_no_swaps_s42": "done",
+    "ctrl_text_full_s43": "done",
+    "ctrl_text_no_swaps_s43": "done",
+    "ctrl_text_large_encoder_s42": "done",
+    "text_s42": "done",
+    "face_s42": "done",
+    "text_s43": "done",
+    "face_s43": "done",
+    "text_s44": "done",
+    "face_s44": "done",
+    "ctrl_face_full_s42": "done",
+    "ctrl_face_no_forensic_s42": "done",
+    "ctrl_face_no_semantic_s42": "done",
+    "ctrl_face_no_joint_s42": "done",
+    "ctrl_text_no_visual_s42": "done",
+    "ctrl_text_generic_encoder_s42": "done",
+    "ctrl_text_no_pairing_s42": "done",
+    "ctrl_face_full_wo_infoswap_s42": "done",
+    "ctrl_face_full_wo_simswap_s42": "done",
+    "ctrl_face_full_wo_HFGI_s42": "done",
+    "ctrl_face_full_wo_StyleCLIP_s42": "done",
+    "ctrl_face_full_s43": "done",
+    "ctrl_face_no_forensic_s43": "done",
+    "ctrl_face_no_semantic_s43": "done",
+    "ctrl_face_no_joint_s43": "done",
+    "ctrl_text_no_visual_s43": "done",
+    "ctrl_text_generic_encoder_s43": "done",
+    "ctrl_text_no_pairing_s43": "done",
+    "ctrl_face_full_wo_infoswap_s43": "done",
+    "ctrl_face_full_wo_simswap_s43": "done",
+    "ctrl_face_full_wo_HFGI_s43": "done",
+    "ctrl_face_full_wo_StyleCLIP_s43": "done",
+    "ctrl_text_large_encoder_s43": "done"
+  }
+}

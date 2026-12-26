@@ -1,0 +1,5 @@
+held_out,seeds,n_test,accuracy_seen,AUC_seen,accuracy_unseen,AUC_unseen
+infoswap,2,9700,96.0,95.85,83.11,84.07
+simswap,2,4868,94.57,93.22,82.58,70.8
+HFGI,2,6286,94.09,93.94,88.54,86.65
+StyleCLIP,2,6050,97.17,97.69,90.01,91.73

@@ -1,0 +1,4 @@
+,faces_per_photograph,recall_IoU50,recall_IoU75,limit_IoUmean,limit_IoU50,limit_IoU75
+train,2.63,98.34,93.68,92.51,99.11,96.61
+val,2.65,98.34,93.2,92.45,99.11,96.33
+test,2.62,98.36,93.61,92.59,99.13,96.61

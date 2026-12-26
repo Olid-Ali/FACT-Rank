@@ -1,0 +1,7 @@
+variant,seeds,Precision,Recall,F1,caption_AUC,change_F1,ci_low,ci_high,p_holm
+full model,2,60.431,70.888,65.239,91.52,,,,
+without visual tokens,2,43.902,61.735,51.307,80.826,-13.938,-14.393,-13.478,0.005
+BERT instead of ELECTRA,2,57.467,67.553,62.102,89.207,-3.136,-3.628,-2.648,0.005
+without source pairing,2,59.778,68.461,63.824,89.703,-1.416,-1.753,-1.055,0.005
+without synthetic caption swaps,2,52.641,65.732,58.442,89.259,-6.785,-7.12,-6.431,0.005
+large instead of base encoder,2,50.638,57.37,53.773,81.223,-11.467,-12.104,-10.815,0.005

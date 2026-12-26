@@ -1,0 +1,5 @@
+variant,seeds,IoUmean,IoU50,IoU75,photo_AUC,face_accuracy,accuracy_hard,change_IoU50,ci_low,ci_high,p_holm
+full model,2,81.693,86.14,85.546,95.339,95.552,92.767,,,,
+without forensic encoder,2,70.041,73.795,73.046,87.488,86.089,78.571,-12.345,-12.696,-11.984,0.003
+without CLIP face features,2,80.899,85.26,84.691,94.857,95.118,92.435,-0.881,-1.093,-0.675,0.003
+without joint scoring,2,81.234,85.624,85.057,94.996,95.229,92.952,-0.517,-0.7,-0.338,0.003

@@ -1,0 +1,21 @@
+group,n,IoU50,face_accuracy,flagged
+all test pairs,50705,91.66,97.89,50.65
+no overlap with the training split,50614,91.65,97.88,50.64
+authentic photographs,23801,94.29,,5.71
+generator: infoswap,9700,89.76,98.12,90.98
+generator: simswap,4868,84.99,96.8,86.11
+generator: HFGI,6286,85.85,97.29,87.09
+generator: StyleCLIP,6050,95.77,99.02,96.4
+faces detected: 1,1469,64.44,100.0,66.83
+faces detected: 2,14459,90.64,98.04,91.6
+faces detected: 3,6131,90.6,97.52,91.56
+faces detected: 4,3051,90.91,97.42,92.09
+faces detected: 5 or more,1794,92.21,97.32,93.39
+manipulated face below 32 px,2749,79.92,96.41,82.16
+manipulated face 32-48 px,7138,89.05,97.86,90.33
+manipulated face 48-72 px,7842,89.61,97.82,90.53
+manipulated face above 72 px,9175,92.14,98.36,92.84
+noise: highest quintile,10142,84.78,96.17,49.77
+sharpness: lowest quintile,10141,85.31,96.03,50.0
+grey-scale photographs,631,94.14,98.52,54.41
+other photographs,30076,96.03,99.07,51.16
